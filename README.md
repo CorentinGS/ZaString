@@ -2,7 +2,7 @@
 
 # ZaString
 
-![ZaString logo](assets/logo.png)
+![ZaString: zero-allocation strings for .NET](assets/banner.png)
 
 [![.NET](https://github.com/CorentinGS/ZaString/actions/workflows/ci.yml/badge.svg)](https://github.com/CorentinGS/ZaString/actions/workflows/ci.yml)
 [![NuGet](https://img.shields.io/nuget/v/ZaString.svg)](https://www.nuget.org/packages/ZaString)
